@@ -1,4 +1,3 @@
-create database ride_share1;
 CREATE TABLE rides (
     ride_id          INTEGER       PRIMARY KEY,
     driver_name      VARCHAR(100)  NOT NULL,
