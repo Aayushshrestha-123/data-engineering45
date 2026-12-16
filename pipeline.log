@@ -1,0 +1,8 @@
+2026-08-04 23:15:13  INFO  Connecting to database…
+2026-08-04 23:15:13  INFO  Running: Revenue by city
+2026-08-04 23:15:13  INFO  Revenue by city: 11 rows returned
+2026-08-04 23:15:13  INFO  Running: Loyalty bonus drivers
+2026-08-04 23:15:13  INFO  Loyalty bonus drivers: 13 rows returned
+2026-08-04 23:15:13  INFO  Running: Outcomes by status
+2026-08-04 23:15:13  INFO  Outcomes by status: 3 rows returned
+2026-08-04 23:15:13  INFO  Connection closed. Done.
